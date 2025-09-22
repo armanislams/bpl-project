@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "img": "https://i.ibb.co/XkvMxBrc/gettyimages-1752198453-2048x2048.jpg",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "rating": 9.2,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 2800000
+  },
+  {
+    "id": 2,
+    "name": "Tamim Iqbal",
+    "img": "https://i.ibb.co/G4xC8YkW/Tamim-Iqbal-Suffers-Heart-Attack-During-Dhaka-Premier-League-Match-Undergoes-Angioplasty-11zon.jpg",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 8.7,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2500000
+  },
+  {
+    "id": 3,
+    "name": "Mushfiqur Rahim",
+    "img": "https://i.ibb.co/RGyTzjMr/Mushfiqur-Rahim-16ae0504644-large.jpg",
+    "country": "Bangladesh",
+    "role": "Wicket-keeper",
+    "rating": 8.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2200000
+  },
+  {
+    "id": 4,
+    "name": "Andre Russell",
+    "img": "https://i.ibb.co/5hBrQkmb/Andre-Russell1.png",
+    "country": "West Indies",
+    "role": "All-rounder",
+    "rating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 3200000
+  },
+  {
+    "id": 5,
+    "name": "Chris Gayle",
+    "img": "https://i.ibb.co/TxBRWvHJ/Chris-Gayle-8.jpg",
+    "country": "West Indies",
+    "role": "Batsman",
+    "rating": 8.8,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 2900000
+  },
+  {
+    "id": 6,
+    "name": "David Warner",
+    "img": "https://i.ibb.co/FLP4wRth/warner-player-of-the-tournamen-0-1200x768-1-1.jpg",
+    "country": "Australia",
+    "role": "Batsman",
+    "rating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "price": 3100000
+  },
+  {
+    "id": 7,
+    "name": "Rashid Khan",
+    "img": "https://i.ibb.co/HD5VksDB/Whats-App-Image-2024-01-31-at-02-41-43.jpg",
+    "country": "Afghanistan",
+    "role": "Bowler",
+    "rating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "price": 2700000
+  },
+  {
+    "id": 8,
+    "name": "Mustafizur Rahman",
+    "img": "https://i.ibb.co/d0DgGCK9/Mustafizur-Rahman.jpg",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 8.6,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 2000000
+  },
+  {
+    "id": 9,
+    "name": "Quinton de Kock",
+    "img": "https://i.ibb.co/v4n9Xc4f/Quinton-de-Kock.png",
+    "country": "South Africa",
+    "role": "Wicket-keeper",
+    "rating": 8.4,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2600000
+  },
+  {
+    "id": 10,
+    "name": "Mohammad Mahmudullah",
+    "img": "https://i.ibb.co/C305Mk7p/abdullah-shafique-small-1724755266.webp",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "rating": 8.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 1800000
+  },
+  {
+    "id": 11,
+    "name": "Kagiso Rabada",
+    "img": "https://i.ibb.co/svv9DC8g/116.png",
+    "country": "South Africa",
+    "role": "Bowler",
+    "rating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 2400000
+  },
+  {
+    "id": 12,
+    "name": "Babar Azam",
+    "img": "https://i.ibb.co/fVxCJFFS/568-camedia.png",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 3000000
+  }
+]
